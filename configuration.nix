@@ -7,13 +7,6 @@
   networking.useDHCP = true;
   networking.firewall.allowedTCPPorts = [ 22 ];
 
-  swapDevices = [
-    {
-      device = "/var/lib/swapfile";
-      size = 2 * 1024;
-    }
-  ];
-
   time.timeZone = "UTC";
 
   services.openssh = {
